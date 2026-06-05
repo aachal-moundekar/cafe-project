@@ -173,11 +173,71 @@
    .btn {
      width: 100%;
    }
-
+   
    .hero-buttons {
      flex-direction: column;
    }
  }
+
+    /* RESPONSIVE */
+    @media(max-width:992px){
+      body{
+        width: 100%;
+      }
+
+      .about-section{
+        grid-template-columns:1fr;
+      }
+
+      .features-container{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .about-hero h1{
+        font-size:48px;
+      }
+    }
+
+    @media(max-width:768px){
+
+      .feature-container,
+      .team-container{
+        grid-template-columns:1fr;
+      }
+
+      .about-hero h1{
+        font-size:38px;
+      }
+
+      .about-content h2,
+      .features h2,
+      .team h2{
+        font-size:32px;
+      }
+    }
+
+    @media(max-width:480px){
+        body{
+        width: 100%;
+      }
+     
+      .features-container{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .about-hero h1{
+        font-size:30px;
+      }
+
+      .btn{
+        width:100%;
+        text-align:center;
+      }
+    }
+
  /* FOOTER */
     footer{
       background:#2b1d16;
