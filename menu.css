@@ -1,0 +1,133 @@
+  *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+    .main-cont{
+      height: 1500vh;
+      width: 100%;
+
+    }
+
+    body{
+      background:#f7f3ee;
+      color:#333;
+      /* padding:5px; */
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:#fff;
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#d4a373;
+    } 
+
+      .menu-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .menu-title h1{
+      font-size:48px;
+      color:#5c3d2e;
+      margin-bottom:10px;
+      margin-top: 50px;
+    }
+
+    .menu-title p{
+      font-size:18px;
+      color:#777;
+    } 
+
+    .menu-card{
+      background:#fff;
+      border-radius:18px;
+      padding:25px;
+      margin: 20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+      height: auto;
+      z-index: 1;
+    } 
+
+    .menu-card:hover{
+         transform:translateY(-15px);
+    }  
+
+     .menu-card h2{
+      color:#b85c38;
+      margin-bottom:20px;
+      font-size:28px;
+      border-bottom:2px solid #eee;
+      padding-bottom:10px;
+    }
+
+    .menu-item{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:18px;
+      align-items:flex-start;
+    }
+
+    .item-info h3{
+      font-size:18px;
+      margin-bottom:5px;
+    }
+
+    .item-info p{
+      font-size:14px;
+      color:#777;
+      line-height:1.4;
+    }
+
+    .price{
+      font-weight:bold;
+      color:#5c3d2e;
+      font-size:18px;
+      margin-left:15px;
+      white-space:nowrap;
+    }  
+
+     /* FOOTER */
+    footer{
+      background:#2b1d16;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media (max-width:768px) {
+      /* body{
+        padding:15px;
+      } */
+      .menu-title h1{
+        font-size:36px;
+      }
+
+      .menu-card{
+        padding:20px;
+      }
+
+      .menu-item{
+        flex-direction:column;
+      }
+
+      .price{
+        margin-left:0;
+        margin-top:8px;
+      }
+    
+   } 
+
+      

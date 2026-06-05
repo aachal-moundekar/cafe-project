@@ -1,0 +1,142 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+ }
+
+ body {
+     background: #f8f4ee;
+ }
+
+ nav ul {
+     display: flex;
+     list-style: none;
+     gap: 25px;
+ }
+
+ nav ul li a {
+     text-decoration: none;
+     color: #fff;
+     font-size: 16px;
+     transition: 0.3s;
+ }
+
+ nav ul li a:hover {
+     color: #d4a373;
+ }
+
+ .booking-section {
+     margin-top: 40px;
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 50px 20px;
+ }
+
+ .container {
+     max-width: 1200px;
+     width: 100%;
+ }
+
+ .booking-content {
+     display: flex;
+     gap: 40px;
+     background: #fff;
+     border-radius: 15px;
+     overflow: hidden;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+ }
+
+ .booking-text {
+     flex: 1;
+     background: #5c3d2e;
+     color: #fff;
+     padding: 60px 40px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+
+ .booking-text h1 {
+     font-size: 48px;
+     margin-bottom: 20px;
+ }
+
+ .booking-text p {
+     font-size: 18px;
+     line-height: 1.8;
+ }
+
+ .booking-form {
+     flex: 1;
+     padding: 50px;
+ }
+
+ .booking-form form {
+     display: flex;
+     flex-direction: column;
+     gap: 15px;
+ }
+
+ .booking-form input,
+ .booking-form select,
+ .booking-form textarea {
+     width: 100%;
+     padding: 14px;
+     border: 1px solid #ddd;
+     border-radius: 8px;
+     outline: none;
+     font-size: 16px;
+ }
+
+ .booking-form input:focus,
+ .booking-form select:focus,
+ .booking-form textarea:focus {
+     border-color: #5c3d2e;
+ }
+
+ .booking-form button {
+     background: #5c3d2e;
+     color: #fff;
+     border: none;
+     padding: 15px;
+     border-radius: 8px;
+     font-size: 18px;
+     transition: 0.3s;
+ }
+
+ .booking-form button:hover {
+     background: #7b533f;
+ }
+ 
+ /* FOOTER */
+    footer{
+      background:#2b1d16;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+
+ /* Responsive Design */
+
+ @media(max-width:768px) {
+
+     .booking-content {
+         flex-direction: column;
+     }
+
+     .booking-text {
+         text-align: center;
+         padding: 40px 25px;
+     }
+
+     .booking-text h1 {
+         font-size: 36px;
+     }
+
+     .booking-form {
+         padding: 30px 20px;
+     }
+ }
